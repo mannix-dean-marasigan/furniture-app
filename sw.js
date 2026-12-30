@@ -1,5 +1,5 @@
-const CACHE = 'furniture-8c3100fbcb62';
-const FILES = ["./","assets/index-DywARgBn.js","assets/__vite-browser-external-Bt-ywf4V.js","assets/demo-7TOdmANx.js","assets/memfs2opfs-PCpe-294.js","assets/nodefs-a_CT44_K.js","assets/opfs-ahp-1xecOfhr.js","assets/web-Cbdy8Xwg.js","assets/web-Ct2xtCmH.js","assets/index-3KX8WIwr.css","assets/initdb-ClfUoPcB.wasm","assets/pglite-B_GYKitX.wasm","assets/pglite-CxES49tc.data","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE = 'furniture-f54af4e4c2e5';
+const FILES = ["./","assets/index-q1zNigkc.js","assets/__vite-browser-external-DjAeAAG5.js","assets/demo-CQzRkSzV.js","assets/demo-ready-DzpZZfvR.js","assets/web-DGeo1TFc.js","assets/web-PMtZvwH1.js","assets/atkinson-hyperlegible-next-extra-wght-normal-BoWPxUks.woff2","assets/atkinson-hyperlegible-next-latin-ext-wght-normal-4AgYgTaY.woff2","assets/atkinson-hyperlegible-next-latin-wght-normal-C_xdwKcO.woff2","assets/demo-files-AzBWb1wb.bin","assets/demo-ready-BDFvgcyP.bin","assets/index-BFsSN1ua.css","assets/pglite-B_GYKitX.wasm","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest"];
 addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => skipWaiting())));
 addEventListener('activate', (e) => e.waitUntil(caches.keys().then((all) => Promise.all(all.filter((k) => k.startsWith('furniture-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => clients.claim())));
 addEventListener('fetch', (e) => {
